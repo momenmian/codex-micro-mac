@@ -1,0 +1,6 @@
+{"dir":"c2s","expect":"initialize","respond":{"userAgent":"codex/0.99-test","codexHome":"/Users/test/.codex"}}
+{"dir":"c2s","expect":"initialized"}
+{"dir":"c2s","expect":"thread/list","respond":{"threads":[{"id":"th_1","name":"webapp","cwd":"/tmp/webapp","status":"idle"}]}}
+{"dir":"s2c","msg":{"jsonrpc":"2.0","method":"turn/started","params":{"threadId":"th_1"}}}
+{"dir":"s2c","msg":{"jsonrpc":"2.0","method":"item/agentMessage/delta","params":{"threadId":"th_1","delta":"Working on it…"}}}
+{"dir":"s2c","msg":{"jsonrpc":"2.0","method":"turn/completed","params":{"threadId":"th_1","status":"completed","usage":{"totalTokens":1200}}}}

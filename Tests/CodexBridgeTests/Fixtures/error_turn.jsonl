@@ -1,0 +1,4 @@
+{"dir":"c2s","expect":"initialize","respond":{"userAgent":"codex/0.99-test","codexHome":"/Users/test/.codex"}}
+{"dir":"c2s","expect":"initialized"}
+{"dir":"s2c","msg":{"jsonrpc":"2.0","method":"turn/started","params":{"threadId":"th_3"}}}
+{"dir":"s2c","msg":{"jsonrpc":"2.0","method":"turn/completed","params":{"threadId":"th_3","status":"failed","error":{"message":"Model stream aborted"}}}}

@@ -1,0 +1,3 @@
+{"dir":"c2s","expect":"initialize","respond":{"userAgent":"codex/0.99-test","codexHome":"/Users/test/.codex"}}
+{"dir":"c2s","expect":"initialized"}
+{"dir":"c2s","expect":"thread/list","respond":{"threads":[{"id":"th_7","name":"panel-owned","cwd":"/tmp/a","status":"running"},{"id":"th_8","title":"desktop-app-session","cwd":"/tmp/b","status":"waitingForApproval"}]}}

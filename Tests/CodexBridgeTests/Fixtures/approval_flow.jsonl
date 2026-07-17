@@ -1,0 +1,7 @@
+{"dir":"c2s","expect":"initialize","respond":{"userAgent":"codex/0.99-test","codexHome":"/Users/test/.codex"}}
+{"dir":"c2s","expect":"initialized"}
+{"dir":"s2c","msg":{"jsonrpc":"2.0","method":"thread/started","params":{"thread":{"id":"th_2","name":"api-server","cwd":"/tmp/api"}}}}
+{"dir":"s2c","msg":{"jsonrpc":"2.0","method":"turn/started","params":{"threadId":"th_2"}}}
+{"dir":"s2c","msg":{"jsonrpc":"2.0","id":501,"method":"execCommandApproval","params":{"threadId":"th_2","command":"swift test"}}}
+{"dir":"c2s","expect":"@response"}
+{"dir":"s2c","msg":{"jsonrpc":"2.0","method":"turn/completed","params":{"threadId":"th_2","status":"completed"}}}

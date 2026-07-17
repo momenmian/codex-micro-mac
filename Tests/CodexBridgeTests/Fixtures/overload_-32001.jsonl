@@ -1,0 +1,3 @@
+{"dir":"c2s","expect":"initialize","respond":{"userAgent":"codex/0.99-test","codexHome":"/Users/test/.codex"}}
+{"dir":"c2s","expect":"initialized"}
+{"dir":"c2s","expect":"thread/list","error":{"code":-32001,"message":"Server overloaded; retry later."}}

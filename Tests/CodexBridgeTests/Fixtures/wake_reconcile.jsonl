@@ -1,0 +1,4 @@
+{"dir":"c2s","expect":"initialize","respond":{"userAgent":"codex/0.99-test","codexHome":"/Users/test/.codex"}}
+{"dir":"c2s","expect":"initialized"}
+{"dir":"c2s","expect":"thread/list","respond":{"threads":[{"id":"th_5","name":"webapp","status":"running"},{"id":"th_6","name":"cli","status":"running"}]}}
+{"dir":"c2s","expect":"thread/list","respond":{"threads":[{"id":"th_5","name":"webapp","status":"completed"},{"id":"th_6","name":"cli","status":"error"}]}}
